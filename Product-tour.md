@@ -6,9 +6,9 @@ Every picture here is the real app. The numbers belong to **Smoky Hill Cycles**,
 
 ![Overview with product demand and the production schedule](https://raw.githubusercontent.com/bartytime4life/production-demand-desk/main/docs/img/overview.png)
 
-## Where the schedule finds room
+## Overloads are moved before they hurt
 
-With proposed purchases allowed, the desk moves five batches earlier. This clears three overloads across two work centers, with no jobs late in the sample plan. [Compare the result using confirmed supply alone](https://github.com/bartytime4life/production-demand-desk/wiki/Buyer-walkthrough).
+The sample shop has more work than people in its busy weeks. The desk moved five batches earlier. Three overloaded weeks became none, and no job is late.
 
 ![Assembly minutes before and after scheduling](https://raw.githubusercontent.com/bartytime4life/production-demand-desk/main/docs/img/chart-leveling.svg)
 
