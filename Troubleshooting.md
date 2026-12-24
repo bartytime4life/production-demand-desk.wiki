@@ -41,6 +41,7 @@ Find what you see, then try the fix. The log often names the cause. Right-click 
 | A backup failed | Open **Settings → Backups** for the reason. Check that the drive has space and the folder exists. |
 | Central Storage Backup says protected projects are missing | An app folder was moved or deleted. Put it back. See [Can I delete the folder?](https://github.com/bartytime4life/production-demand-desk/wiki/Uninstall#can-i-delete-the-folder) |
 | The other apps do not see the desk | In **Settings → Export files**, check that it is on and shows no problem, then choose **Publish now**. Both apps need the same `DESK_DATA_ROOT` folder. |
+| **Business apps** says an app is not running | Start it from **Start → Business Suite**. If it runs on another computer, [set its address](https://github.com/bartytime4life/production-demand-desk/wiki/Administration#settings-outside-the-desk). |
 | Sales cannot send an order | Both apps need the same `DESK_POS_TOKEN`, and Sales needs this desk's ID. Product names must match. |
 
 ## Questions
