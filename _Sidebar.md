@@ -25,4 +25,5 @@
 
 - [Glossary](https://github.com/bartytime4life/production-demand-desk/wiki/Glossary)
 - [Project history](https://github.com/bartytime4life/production-demand-desk/wiki/Project-history)
+- [Suite validation](https://github.com/bartytime4life/production-demand-desk/wiki/Suite-validation)
 - [Development](https://github.com/bartytime4life/production-demand-desk/wiki/Development)
